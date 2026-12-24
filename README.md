@@ -238,6 +238,7 @@ The New Illustrated TLS Connection
 ## TLS General
 
 - [You should read this an skip the rest of the list](https://www.feistyduck.com/books/bulletproof-ssl-and-tls/reviewerKit.html)
+- [Renewal is not deployment](https://blog.trstctl.com/renewal-is-not-deployment) - How to check that a service is presenting its renewed certificate.
 
 ### Trends
 
